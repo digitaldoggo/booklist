@@ -1,0 +1,21 @@
+{
+  "name": "booklist",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "git@github.com:digitaldoggo/booklist.git",
+  "author": "unscannable <yourkungfunogood@protonmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "start": "docsify serve docs",
+    "build": "docsify build docs",
+    "deploy": "docsify deploy docs --repo digitaldoggo/booklist --message 'Update booklist'"
+  },
+  "description": "A list of books we have or want",
+  "keywords": [
+    "books"
+  ],
+  "homepage": "https://digitaldoggo.github.io/booklist/",
+  "devDependencies": {
+    "docsify-cli": "^4.4.4"
+  }
+}
